@@ -1,4 +1,4 @@
-# MiniOS 2
+# MiniOS 2 Destin
 
 MiniOS 2 is a command-prompt OS simulator that runs in Windows CMD using Python 3. It is an application, not a replacement for Windows. Its `shutdown` command exits MiniOS and never shuts down your computer.
 
