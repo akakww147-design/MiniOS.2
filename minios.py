@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""MiniOS 2: a command-prompt OS simulator. Run with: python minios.py"""
+"""MiniOS 2 — Destin: a command-prompt OS simulator."""
 
 import json
 import os
@@ -85,7 +85,7 @@ def show_help(command=None):
         for name, text in matches:
             print(f"  {name:<20} {text}")
         return
-    print("\nMiniOS 2 command key — every command and what it does")
+    print("\nMiniOS 2 — Destin command key: every command and what it does")
     print("=" * 74)
     for name, text in COMMANDS.items():
         print(f"  {name:<20} {text}")
@@ -113,13 +113,14 @@ def run():
     fs = load_fs()
     cwd = ["home", "user"] if find(fs, ["home", "user"]) else []
     print("=" * 60)
-    print(" Welcome to MiniOS 2 — a mini OS simulator for your terminal")
-    print(" Type help for the command key. shutdown closes MiniOS only.")
+    print(" Welcome to MiniOS 2 — Destin")
+    print(" A mini OS simulator for your terminal. Type help for the command key.")
+    print(" shutdown closes MiniOS only; your computer stays on.")
     print("=" * 60)
     show_help()
     while True:
         try:
-            raw = input(f"MiniOS:/{'/'.join(cwd')}> ").strip()
+            raw = input(f"MiniOS:/{'/'.join(cwd)}> ").strip()
         except (EOFError, KeyboardInterrupt):
             print("\nMiniOS closed. Your computer is still running.")
             break
