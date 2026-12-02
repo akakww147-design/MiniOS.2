@@ -2,7 +2,9 @@
 
 **Destin** is the codename for MiniOS 2, a command-prompt OS simulator that runs in Windows CMD using Python 3. It is an application, not a replacement for Windows. Its `shutdown` command exits MiniOS and never shuts down your computer.
 
-## Launch in Windows CMD
+> **New version:** MiniOS 3 — **Siesta** is now the latest release. Visit the [MiniOS.3 repository](https://github.com/akakww147-design/MiniOS.3) for the new version and its Windows installation instructions.
+
+## Launch MiniOS 2 in Windows CMD
 
 1. Install Python 3 from [python.org](https://www.python.org/downloads/windows/) if needed. During installation, enable **Add Python to PATH**.
 2. Download this repository using **Code → Download ZIP**, then extract it. Or clone it with Git.
